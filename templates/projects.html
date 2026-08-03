@@ -1,0 +1,54 @@
+{% extends 'layout.html' %}
+{% block content %}
+<section class="page-section">
+  <div class="section-header">
+    <span class="section-badge">PORTFOLIO</span>
+    <h2>Featured Projects</h2>
+  </div>
+  <div class="project-grid">
+    <article class="project-card">
+      <div class="project-header">
+        <h3>Full-Stack Portfolio Web App</h3>
+        <span class="tag">Featured</span>
+      </div>
+      <p>A multi-page portfolio constructed with Python Flask using MVC architecture, SQLite database storage, dynamic REST API endpoints, and glassmorphic UI.</p>
+      <div class="project-tech">
+        <span>Flask</span>
+        <span>Python</span>
+        <span>SQLite</span>
+        <span>JavaScript</span>
+        <span>HTML5/CSS3</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-header">
+        <h3>Interactive Analytics Dashboard</h3>
+        <span class="tag">Web App</span>
+      </div>
+      <p>Data visualization dashboard rendering real-time statistics, chart visualizations, and user metrics with responsive design and dark mode styling.</p>
+      <div class="project-tech">
+        <span>JavaScript ES6</span>
+        <span>Chart.js</span>
+        <span>REST API</span>
+        <span>CSS Grid</span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-header">
+        <h3>RESTful Contact Management API</h3>
+        <span class="tag">Backend</span>
+      </div>
+      <p>Decoupled backend API service for message processing, input validation, structured SQLite persistence, and JSON payload handling.</p>
+      <div class="project-tech">
+        <span>Python</span>
+        <span>Flask Blueprint</span>
+        <span>SQLite3</span>
+        <span>JSON</span>
+      </div>
+    </article>
+  </div>
+</section>
+{% endblock %}
+

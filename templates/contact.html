@@ -1,0 +1,53 @@
+{% extends 'layout.html' %}
+{% block content %}
+<section class="page-section contact-layout">
+  <div class="contact-form-container">
+    <div class="section-header">
+      <span class="section-badge">GET IN TOUCH</span>
+      <h2>Contact Form</h2>
+    </div>
+    <p class="contact-desc">Send a message directly to the backend database via the Flask REST API.</p>
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="John Doe" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="john@example.com" required />
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+
+  <aside class="info-card recent-submissions-card">
+    <div class="aside-header">
+      <h3>Recent Submissions</h3>
+      <span class="badge">SQLite Database</span>
+    </div>
+    <p class="aside-subtext">Live records fetched from SQLite table <code>contacts</code>:</p>
+    <ul id="submissionsList" class="submissions-list">
+      {% if recent_contacts %}
+        {% for item in recent_contacts %}
+          <li class="submission-item">
+            <div class="submission-title"><strong>{{ item.name }}</strong></div>
+            <div class="submission-subject">{{ item.subject }}</div>
+          </li>
+        {% endfor %}
+      {% else %}
+        <li class="no-submissions">No messages recorded yet. Be the first to reach out!</li>
+      {% endif %}
+    </ul>
+  </aside>
+</section>
+{% endblock %}
+

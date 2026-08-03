@@ -1,0 +1,52 @@
+{% extends 'layout.html' %}
+{% block content %}
+<section class="hero hero-home">
+  <div class="hero-copy">
+    <div class="hero-heading">
+      <span class="hero-small">Hello, I'm Arun P</span>
+      <h1>PORTFOLIO</h1>
+    </div>
+    <p class="hero-tagline">Creative Web Designer & Full-Stack Developer</p>
+    <p class="hero-subtext">Crafting performant web experiences, scalable Flask APIs, and elegant UI interfaces using modern MVC architecture.</p>
+
+    <div class="hero-actions">
+      <a href="{{ url_for('main.projects') }}" class="btn btn-primary">View Projects</a>
+      <a href="{{ url_for('main.contact') }}" class="btn btn-secondary">Get In Touch</a>
+    </div>
+
+    <div class="hero-footer">
+      <div class="hero-labels">
+        <span class="badge"><i class="dot"></i> Web Design</span>
+        <span class="badge"><i class="dot"></i> Flask Apps</span>
+        <span class="badge"><i class="dot"></i> REST APIs</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-image-card">
+    <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Arun P Profile" />
+  </div>
+</section>
+
+<section class="section-grid">
+  <article class="info-card">
+    <div class="card-icon">⚡</div>
+    <h3>About Me</h3>
+    <p>Passionate software engineer building elegant interfaces and robust full-stack applications grounded in clean code and MVC patterns.</p>
+    <a href="{{ url_for('main.about') }}" class="card-link">Learn More &rarr;</a>
+  </article>
+  <article class="info-card">
+    <div class="card-icon">🛠️</div>
+    <h3>Core Skills</h3>
+    <p>Proficient in HTML5, CSS3, JavaScript, Python, Flask, SQLite database design, and RESTful web service integrations.</p>
+    <a href="{{ url_for('main.skills') }}" class="card-link">Explore Skills &rarr;</a>
+  </article>
+  <article class="info-card">
+    <div class="card-icon">🏆</div>
+    <h3>Achievements</h3>
+    <p>Recognized for shipping production-grade full-stack solutions, high user satisfaction, and modular software architecture.</p>
+    <a href="{{ url_for('main.achievements') }}" class="card-link">View Milestones &rarr;</a>
+  </article>
+</section>
+{% endblock %}
+
